@@ -10,6 +10,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
@@ -36,9 +37,11 @@ fun BoxconImagen(modifier: Modifier = Modifier) {
             .background(Color.White)
     ) {
         Image(
-            painter = painterResource(id = R.drawable.ic_launcher_foreground),
+            painter = painterResource(id = R.drawable.mexico),
             contentDescription = null,
             modifier = Modifier.align(Alignment.Center)
+                .size(200.dp)
+                .rotate(90f)
         )
     }
 }

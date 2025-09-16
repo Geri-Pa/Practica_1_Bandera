@@ -17,6 +17,7 @@ import androidx.compose.ui.unit.dp
 import com.example.practica_1_bandera.screens.Box1
 import com.example.practica_1_bandera.screens.Box2
 import com.example.practica_1_bandera.screens.BoxconImagen
+
 import com.example.practica_1_bandera.ui.theme.Practica_1_BanderaTheme
 
 class MainActivity : ComponentActivity() {
