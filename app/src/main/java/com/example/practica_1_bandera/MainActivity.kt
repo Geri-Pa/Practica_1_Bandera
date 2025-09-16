@@ -4,14 +4,19 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.practica_1_bandera.screens.InicioScreen
+import androidx.compose.ui.unit.dp
+import com.example.practica_1_bandera.screens.Box1
+import com.example.practica_1_bandera.screens.Box2
+import com.example.practica_1_bandera.screens.BoxconImagen
 import com.example.practica_1_bandera.ui.theme.Practica_1_BanderaTheme
 
 class MainActivity : ComponentActivity() {
@@ -21,7 +26,11 @@ class MainActivity : ComponentActivity() {
         setContent {
             Practica_1_BanderaTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    InicioScreen(modifier = Modifier.padding(innerPadding))
+                    Column( modifier = Modifier.padding(innerPadding).fillMaxSize()) {
+                        Box1(modifier = Modifier.fillMaxWidth().padding(8.dp))
+                        BoxconImagen(modifier = Modifier.fillMaxWidth().padding(8.dp))
+                        Box2(modifier = Modifier.fillMaxWidth().padding(8.dp))
+                    }
   //                  Greeting(
   //                      name = "Android",
   //                      modifier = Modifier.padding(innerPadding)

@@ -3,6 +3,7 @@ package com.example.practica_1_bandera.screens
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
@@ -39,5 +40,15 @@ fun BoxconImagen(modifier: Modifier = Modifier) {
             contentDescription = null,
             modifier = Modifier.align(Alignment.Center)
         )
+    }
+}
+@Composable
+fun Box2(modifier: Modifier = Modifier) {
+    Box(
+        modifier = Modifier.fillMaxWidth()
+            .width(450.dp)
+            .size(275.dp)
+            .background(Color(0xFFCE1126))
+    ) {
     }
 }
