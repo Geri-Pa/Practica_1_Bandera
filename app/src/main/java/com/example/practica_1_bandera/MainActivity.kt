@@ -28,7 +28,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             Practica_1_BanderaTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Row( modifier = Modifier.padding(innerPadding).fillMaxSize()) {
+                    Column( modifier = Modifier.padding(innerPadding).fillMaxSize()) {
                         Box1(modifier = Modifier.fillMaxWidth().padding(8.dp))
                         BoxconImagen(modifier = Modifier.fillMaxWidth().padding(8.dp))
                         Box2(modifier = Modifier.fillMaxWidth().padding(8.dp))
