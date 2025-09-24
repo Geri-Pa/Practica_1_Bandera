@@ -13,10 +13,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import androidx.compose.ui.unit.dp
-import com.example.practica_1_bandera.screens.Box1
-import com.example.practica_1_bandera.screens.Box2
-import com.example.practica_1_bandera.screens.BoxconImagen
+import com.example.practica_1_bandera.screens.InicioScreens
 
 import com.example.practica_1_bandera.ui.theme.Practica_1_BanderaTheme
 
@@ -28,9 +25,7 @@ class MainActivity : ComponentActivity() {
             Practica_1_BanderaTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Column( modifier = Modifier.padding(innerPadding).fillMaxSize()) {
-                        Box1(modifier = Modifier.fillMaxWidth().padding(8.dp))
-                        BoxconImagen(modifier = Modifier.fillMaxWidth().padding(8.dp))
-                        Box2(modifier = Modifier.fillMaxWidth().padding(8.dp))
+                        InicioScreens(modifier = Modifier.padding(innerPadding))
                     }
   //                  Greeting(
   //                      name = "Android",
