@@ -21,9 +21,9 @@ import com.example.practica_1_bandera.R
 fun Box1(modifier: Modifier = Modifier) {
     Box(
         modifier = Modifier
-            .width(450.dp)
-            .size(275.dp)
-            .background(Color(0xFF006847) )
+            .fillMaxWidth()
+            .size(115.dp)
+            .background(Color(0xFF2BA4E2))
     ) {
     }
 }
@@ -32,26 +32,25 @@ fun Box1(modifier: Modifier = Modifier) {
 fun BoxconImagen(modifier: Modifier = Modifier) {
     Box(
         modifier = Modifier
-            .width(450.dp)
-            .size(275.dp)
+            .fillMaxWidth()
+            .size(115.dp)
             .background(Color.White)
     ) {
         Image(
-            painter = painterResource(id = R.drawable.mexico),
+            painter = painterResource(id = R.drawable.argentina),
             contentDescription = null,
             modifier = Modifier.align(Alignment.Center)
-                .size(200.dp)
-                .rotate(90f)
+                .size(100.dp)
         )
     }
 }
 @Composable
 fun Box2(modifier: Modifier = Modifier) {
     Box(
-        modifier = Modifier.fillMaxWidth()
-            .width(450.dp)
-            .size(275.dp)
-            .background(Color(0xFFCE1126))
+        modifier = Modifier
+            .fillMaxWidth()
+            .size(115.dp)
+            .background(Color(0xFF2BA4E2))
     ) {
     }
 }
