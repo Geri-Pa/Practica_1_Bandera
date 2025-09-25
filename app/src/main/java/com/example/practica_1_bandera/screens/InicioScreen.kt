@@ -39,13 +39,14 @@ fun InicioScreens(modifier: Modifier){
                     .size(200.dp)
                     .rotate(45F)
                     .background(Color(0xFFFEDF00))
-                    )
-              Box(modifier = Modifier
+                )
+
+                 Box(modifier = Modifier
                 .align(Alignment.Center)
                 .size(150.dp)
                 .clip(shape = CircleShape)
                 .background(Color(0xFF002776))
-            )
+                )
 
         }
 
