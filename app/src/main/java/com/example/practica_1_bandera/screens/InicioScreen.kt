@@ -18,42 +18,53 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.RoundRect
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ModifierLocalBeyondBoundsLayout
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
+import androidx.constraintlayout.compose.ConstraintLayout
+import androidx.constraintlayout.compose.ConstraintSet // Si la usas
+import androidx.constraintlayout.compose.Dimension
+
 import com.example.practica_1_bandera.R
 
 @Composable
 fun InicioScreens(modifier: Modifier){
+Box(modifier = Modifier.fillMaxWidth().size(300.dp)) {
     Column(modifier = modifier.background(Color.White)) {
 
-        Box(modifier= Modifier.fillMaxWidth().weight(1f))
+        Box(modifier = Modifier.fillMaxWidth().weight(1f))
         {
             Row(modifier = Modifier.fillMaxWidth()) {
-                Box(modifier = Modifier.weight(1f).background(Color.Red).fillMaxHeight())
-                Spacer(modifier = modifier.width(100.dp))
+                Box(modifier = Modifier.weight(2f).background(Color.White).fillMaxHeight())
                 Box(modifier = Modifier.weight(3f).background(Color.Red).fillMaxHeight())
             }
         }
-        Spacer(modifier = modifier.height(40.dp))
-        Box(modifier= Modifier.fillMaxWidth().weight(1f))
+        Box(modifier = Modifier.fillMaxWidth().weight(1f))
         {
             Row(modifier = Modifier.fillMaxWidth()) {
-                Box(modifier = Modifier.weight(1f).background(Color.Red).fillMaxHeight())
-                Spacer(modifier = modifier.width(100.dp))
-                Box(modifier = Modifier.weight(3f).background(Color.Red).fillMaxHeight())
+                Box(modifier = Modifier.weight(1f).background(Color.Blue).fillMaxHeight())
             }
         }
     }
 
+}
 }
 
 
 @Preview(showBackground = true, showSystemUi = false)
 @Composable
 fun InicioScreensPreview() {
-    InicioScreens(modifier = Modifier
-        .fillMaxSize())
+    InicioScreens(modifier = Modifier)
 }
+
+
+
+
+
+
