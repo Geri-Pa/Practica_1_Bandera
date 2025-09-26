@@ -56,7 +56,6 @@ Box(modifier = Modifier.fillMaxWidth().size(300.dp)) {
 }
 }
 
-
 @Preview(showBackground = true, showSystemUi = false)
 @Composable
 fun InicioScreensPreview() {
