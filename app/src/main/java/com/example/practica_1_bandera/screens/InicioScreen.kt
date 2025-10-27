@@ -40,16 +40,16 @@ Box(modifier = Modifier.fillMaxWidth().size(300.dp)) {
         Box(modifier = Modifier.fillMaxWidth().weight(1f))
         {
             Row(modifier = Modifier.fillMaxWidth()) {
-                Box(modifier = Modifier.weight(2f).background(Color.White).fillMaxHeight()){
-                    Image(painter = painterResource(id = R.drawable.chile), contentDescription = "", modifier = Modifier.fillMaxSize())
+                Box(modifier = Modifier.weight(2f).background(Color(0xFF0032A0)).fillMaxHeight()){
+                    Image(painter = painterResource(id = R.drawable.chile), contentDescription = "", modifier = Modifier.size(130.dp))
                 }
-                Box(modifier = Modifier.weight(3f).background(Color.Red).fillMaxHeight())
+                Box(modifier = Modifier.weight(3f).background(Color(0xFFFFFFFF)).fillMaxHeight())
             }
         }
         Box(modifier = Modifier.fillMaxWidth().weight(1f))
         {
             Row(modifier = Modifier.fillMaxWidth()) {
-                Box(modifier = Modifier.weight(1f).background(Color.Blue).fillMaxHeight())
+                Box(modifier = Modifier.weight(1f).background(Color(0xFFDA291C)).fillMaxHeight())
             }
         }
     }
