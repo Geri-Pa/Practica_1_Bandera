@@ -40,7 +40,9 @@ Box(modifier = Modifier.fillMaxWidth().size(300.dp)) {
         Box(modifier = Modifier.fillMaxWidth().weight(1f))
         {
             Row(modifier = Modifier.fillMaxWidth()) {
-                Box(modifier = Modifier.weight(2f).background(Color.White).fillMaxHeight())
+                Box(modifier = Modifier.weight(2f).background(Color.White).fillMaxHeight()){
+                    Image(painter = painterResource(id = R.drawable.chile), contentDescription = "", modifier = Modifier.fillMaxSize())
+                }
                 Box(modifier = Modifier.weight(3f).background(Color.Red).fillMaxHeight())
             }
         }
