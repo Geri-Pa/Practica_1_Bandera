@@ -53,13 +53,10 @@ Box(modifier = Modifier.fillMaxWidth().size(300.dp)) {
         }
         Box(modifier = Modifier.fillMaxWidth().weight(1f))
         {
-
         }
         Box(modifier = Modifier.fillMaxWidth().weight(1f).background(Color(0,75,135)))
         {
         }
-
-
     }
     Box(modifier = Modifier.rotate(270f).clip(shape = GenericShape { size, _ ->
         moveTo(0f, 0f)
@@ -68,11 +65,14 @@ Box(modifier = Modifier.fillMaxWidth().size(300.dp)) {
         close()
     }).background(Color(0xFFDA291C))
         .size(300.dp, 300.dp)
-
         .align(alignment = Alignment.TopStart)
 
     ){
-        Image(painter = painterResource(id = R.drawable.chile), contentDescription = "", modifier = Modifier.rotate(90f).size(100.dp).align(alignment = Alignment.Center))
+        Image(painter = painterResource(id = R.drawable.chile),
+            contentDescription = "",
+            modifier = Modifier.rotate(90f)
+                .size(100.dp)
+                .align(alignment = Alignment.Center))
     }
 }
 }
