@@ -27,8 +27,7 @@ import com.example.practica_1_bandera.R
 
 @Composable
 fun InicioScreens(modifier: Modifier){
-    Column(modifier = modifier.background(Color.White)) {
-
+    Column(modifier = modifier) {
         Box(modifier= Modifier.fillMaxWidth().weight(1f))
         {
             Row(modifier = Modifier.fillMaxWidth()) {
